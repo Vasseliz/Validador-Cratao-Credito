@@ -1,0 +1,14 @@
+C:\Users\nicol\OneDrive\Desktop\E-SOFTWARE\E-SOFTWARE\Ano2\Semestre1\c# dio\validador-de-bandeiras\ValidadorCartao\bin\Debug\net10.0\ValidadorCartao.exe
+C:\Users\nicol\OneDrive\Desktop\E-SOFTWARE\E-SOFTWARE\Ano2\Semestre1\c# dio\validador-de-bandeiras\ValidadorCartao\bin\Debug\net10.0\ValidadorCartao.deps.json
+C:\Users\nicol\OneDrive\Desktop\E-SOFTWARE\E-SOFTWARE\Ano2\Semestre1\c# dio\validador-de-bandeiras\ValidadorCartao\bin\Debug\net10.0\ValidadorCartao.runtimeconfig.json
+C:\Users\nicol\OneDrive\Desktop\E-SOFTWARE\E-SOFTWARE\Ano2\Semestre1\c# dio\validador-de-bandeiras\ValidadorCartao\bin\Debug\net10.0\ValidadorCartao.dll
+C:\Users\nicol\OneDrive\Desktop\E-SOFTWARE\E-SOFTWARE\Ano2\Semestre1\c# dio\validador-de-bandeiras\ValidadorCartao\bin\Debug\net10.0\ValidadorCartao.pdb
+C:\Users\nicol\OneDrive\Desktop\E-SOFTWARE\E-SOFTWARE\Ano2\Semestre1\c# dio\validador-de-bandeiras\ValidadorCartao\obj\Debug\net10.0\ValidadorCartao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nicol\OneDrive\Desktop\E-SOFTWARE\E-SOFTWARE\Ano2\Semestre1\c# dio\validador-de-bandeiras\ValidadorCartao\obj\Debug\net10.0\ValidadorCartao.AssemblyInfoInputs.cache
+C:\Users\nicol\OneDrive\Desktop\E-SOFTWARE\E-SOFTWARE\Ano2\Semestre1\c# dio\validador-de-bandeiras\ValidadorCartao\obj\Debug\net10.0\ValidadorCartao.AssemblyInfo.cs
+C:\Users\nicol\OneDrive\Desktop\E-SOFTWARE\E-SOFTWARE\Ano2\Semestre1\c# dio\validador-de-bandeiras\ValidadorCartao\obj\Debug\net10.0\ValidadorCartao.csproj.CoreCompileInputs.cache
+C:\Users\nicol\OneDrive\Desktop\E-SOFTWARE\E-SOFTWARE\Ano2\Semestre1\c# dio\validador-de-bandeiras\ValidadorCartao\obj\Debug\net10.0\ValidadorCartao.dll
+C:\Users\nicol\OneDrive\Desktop\E-SOFTWARE\E-SOFTWARE\Ano2\Semestre1\c# dio\validador-de-bandeiras\ValidadorCartao\obj\Debug\net10.0\refint\ValidadorCartao.dll
+C:\Users\nicol\OneDrive\Desktop\E-SOFTWARE\E-SOFTWARE\Ano2\Semestre1\c# dio\validador-de-bandeiras\ValidadorCartao\obj\Debug\net10.0\ValidadorCartao.pdb
+C:\Users\nicol\OneDrive\Desktop\E-SOFTWARE\E-SOFTWARE\Ano2\Semestre1\c# dio\validador-de-bandeiras\ValidadorCartao\obj\Debug\net10.0\ValidadorCartao.genruntimeconfig.cache
+C:\Users\nicol\OneDrive\Desktop\E-SOFTWARE\E-SOFTWARE\Ano2\Semestre1\c# dio\validador-de-bandeiras\ValidadorCartao\obj\Debug\net10.0\ref\ValidadorCartao.dll
